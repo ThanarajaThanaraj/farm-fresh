@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-cream text-charcoal font-body;
+  min-height: 100vh;
+}
+
+.page-container {
+  @apply max-w-6xl mx-auto;
+}
+
+.form-container {
+  @apply max-w-md mx-auto;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Fraunces', serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #b9d1ae;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  @apply bg-forest-700 text-cream font-semibold rounded-soft py-3 px-4 text-center active:scale-[0.98] transition-transform disabled:opacity-50 disabled:active:scale-100;
+}
+
+.btn-secondary {
+  @apply bg-white border border-forest-200 text-forest-700 font-semibold rounded-soft py-3 px-4 text-center active:scale-[0.98] transition-transform;
+}
+
+.input-field {
+  @apply w-full rounded-soft border border-forest-100 bg-white px-4 py-3 text-sm outline-none focus:border-forest-400 focus:ring-2 focus:ring-forest-100 transition;
+}
+
+.card {
+  @apply bg-white rounded-soft shadow-sm border border-forest-50;
+}
